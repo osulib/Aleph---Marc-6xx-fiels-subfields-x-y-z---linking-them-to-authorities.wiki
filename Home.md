@@ -1,4 +1,4 @@
-## How to link 6xx Marc fields, subdivisions in subfields x,y,z to authority records. This allows to use unpreferred terms from authority records to be searched/find by users, not only the terms directly included in x,y,z subfields.
+## How to link 6xx Marc fields, subdivisions in subfields x,y,z to authority records. This allows the use of unpreferred terms from authority records for searching by users, not only the terms directly included in x,y,z subfields.
 
 The authority records contain authority ID (subfield 7 or field 001) that are used for linking to BIB 6xx fields in general. But subfields x,y,z do not contain the ID, but as big most of them are unique terms, they can be linked to AUT. Like in the case of National Authorities of the Czech Republic.
 
